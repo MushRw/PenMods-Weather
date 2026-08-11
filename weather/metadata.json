@@ -1,0 +1,10 @@
+{
+    "id": "com.weather.viewer",
+    "name": "天气",
+    "version": "2.0.0",
+    "author": "姓胡的胡萝卜 (https://github.com/xhdhlb) & DeepSeek；MushRw 修改",
+    "description": "使用 Open-Meteo 的天气插件，支持国内城市级联选择、IP 定位、逐小时/逐日预报。",
+    "icon": "file://userdisk/PenMods/plugins/weather/icon.png",
+    "main_qml": "main.qml",
+    "license": "GPL-3.0"
+}
